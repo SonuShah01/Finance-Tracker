@@ -1,0 +1,5 @@
+{
+  "name": "FinanceTracker",
+  "description": "A financial tracking app to manage income, expenses, and budgets.",
+  "requestFramePermissions": []
+}
